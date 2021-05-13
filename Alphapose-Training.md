@@ -1,10 +1,14 @@
 ## Build pytorch
+```
 export VERSION=XX
 docker build -t wildflowerschools/wf-deep-docker:cuda10.2-pytorch-base-v$VERSION -f pytorch-base.dockerfile .
+```
 
 ## Build alphapose-base
+```
 export VERSION=XX
 docker build -t wildflowerschools/wf-deep-docker:cuda10.2-alphapose-base-v$VERSION -f alphapose-base.dockerfile .
+```
 
 ## Training
 ```
