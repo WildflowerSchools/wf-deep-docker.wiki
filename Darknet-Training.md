@@ -93,4 +93,6 @@ python3 ./scripts/map_score.py --coco-ann-file /build/darknet/data/wf-coco-gt-yo
 !g/"category_id" 1\,/d
 ```
 
+```
 python3 ./scripts/map_score.py --coco-ann-file /build/darknet/data/wf-coco-gt-yolo-v0.1/wf-val.json --res-file /build/darknet/results/coco.json
+```
