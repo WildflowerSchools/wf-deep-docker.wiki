@@ -32,6 +32,8 @@ docker run -ti --rm --gpus all --ipc=host \
     --pretrained fast_421_res152_256x192
 ```
 
+## Evaluate
+
 ### Bash into container
 ```
 export VERSION=XX
@@ -44,9 +46,8 @@ docker run -ti --entrypoint '' --rm --gpus all --ipc=host \
     wildflowerschools/wf-deep-docker:cuda10.2-alphapose-base-v$VERSION bash
 ```
 
-## Evaluate
-
-
+### Run evaluation script
+```
 ./scripts/evaluate.sh \
     --detector-type yolov4 \
     --dataset-type wfcoco17 \
@@ -54,7 +55,7 @@ docker run -ti --entrypoint '' --rm --gpus all --ipc=host \
     --model ./data/weights/wf_res152_256x192.0.2.yolov4.pth \
     --coco-dir ./data/wf-coco/wf-coco-gt-alphapose-v0.3 \
     --eval-type keypoints
-
+```
 
 ## Inference
 ```
